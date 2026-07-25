@@ -1,0 +1,125 @@
+/* Variables de couleurs */
+:root {
+  --couleur-principale: #2563eb;
+  --couleur-fond: #f3f4f6;
+  --couleur-carte: #ffffff;
+  --couleur-texte: #1f2937;
+  --couleur-maigreur: #f59e0b;
+  --couleur-normal: #22c55e;
+  --couleur-surpoids: #f97316;
+  --couleur-obesite: #ef4444;
+  --couleur-bordure: #e5e7eb;
+}
+
+/* Réinitialisation de base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Style général de la page */
+body {
+  min-height: 100vh;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+/* En-tête */
+.entete {
+  padding: 40px 20px;
+  text-align: center;
+  background-color: var(--couleur-principale);
+  color: white;
+}
+
+.entete h1 {
+  margin-bottom: 8px;
+  font-size: 2rem;
+}
+
+.sous-titre {
+  font-size: 1rem;
+}
+
+/* Contenu principal */
+main {
+  width: 90%;
+  max-width: 640px;
+  margin: 40px auto;
+}
+
+/* Carte */
+.carte {
+  margin-bottom: 30px;
+  padding: 30px;
+  background-color: var(--couleur-carte);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.carte h2 {
+  margin-bottom: 20px;
+}
+
+/* Résultats */
+.resultat {
+  margin-bottom: 10px;
+  padding: 12px 15px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+/* Couleurs des catégories d'IMC */
+.maigreur {
+  background-color: var(--couleur-maigreur);
+  color: white;
+}
+
+.normal {
+  background-color: var(--couleur-normal);
+  color: white;
+}
+
+.surpoids {
+  background-color: var(--couleur-surpoids);
+  color: white;
+}
+
+.obesite {
+  background-color: var(--couleur-obesite);
+  color: white;
+}
+
+/* Tableau */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--couleur-bordure);
+}
+
+th {
+  background-color: var(--couleur-principale);
+  color: white;
+}
+
+/* Zébrage des lignes du tableau */
+tbody tr:nth-child(even) {
+  background-color: var(--couleur-fond);
+}
+
+/* Pied de page */
+.pied {
+  padding: 20px;
+  text-align: center;
+  background-color: var(--couleur-texte);
+  color: white;
+}
